@@ -4023,9 +4023,9 @@ dependencies = [
 
 [[package]]
 name = "zag"
-version = "0.17.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c129e725081d9cd0a524c1775a81cf7213aee0436b57ae9cf7e3911169fbf4c9"
+checksum = "5ce06eac7ef062381b8cc529bab1aebcf35f195c49cef9e61ea2f96304a5bd9d"
 dependencies = [
  "zag-agent",
  "zag-orch",
@@ -4034,9 +4034,9 @@ dependencies = [
 
 [[package]]
 name = "zag-agent"
-version = "0.17.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "15faaa206419a9134aa2571e0364fac2f7a81250510114cd4c287e5c912a7e46"
+checksum = "65e79821be8e4da3f13a070b0c35b002eb1e224c3ce9b28a6327bb6aeefc0c32"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -4059,9 +4059,9 @@ dependencies = [
 
 [[package]]
 name = "zag-orch"
-version = "0.17.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "05c3e6f9227bd790f9a71e7d081eaa722c4fe2ea224b2e1618b5c260f96cb8db"
+checksum = "d72be78faa553e0cc18a40f35479f919b436b8f2ecb188aec710e2be5b1f1fc7"
 dependencies = [
  "anyhow",
  "chrono",
@@ -4077,9 +4077,9 @@ dependencies = [
 
 [[package]]
 name = "zag-serve"
-version = "0.17.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "25e15cf368361915321c8949d6a69f307b5057af3b92ccc849901f2166447c6d"
+checksum = "c42d11dff880490e17fccebc5f938a7e8a242124c8e29b22b87084e1621e4f9d"
 dependencies = [
  "anyhow",
  "axum",
